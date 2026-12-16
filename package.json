@@ -47,5 +47,11 @@
         "js-search": "2.0.0",
         "marked": "^11.1.1",
         "redis": "3.1.2"
+    },
+    "pnpm": {
+        "overrides": {
+            "cross-spawn@<6.0.8": "^6.0.8",
+            "cross-spawn@>=7.0.0 <7.1.1": "^7.1.1"
+        }
     }
 }
